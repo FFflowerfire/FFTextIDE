@@ -15,9 +15,9 @@ my profile:
 [github profile](https://github.com/FFflowerFire)
 
 file structure:
-FFTextIDE.git
- |
- |_Text.sh // IDE Main shell
- |_README.md
- |_id_ed25519.pub // public key
+- #### FFTextIDE.git
+ 
+- ##### Text.sh // IDE Main shell
+- ##### README.md
+- ##### id_ed25519.pub // public key
 
