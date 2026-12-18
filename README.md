@@ -15,7 +15,7 @@ my profile:
 [github profile](https://github.com/FFflowerFire)
 
 file structure:
-- #### FFTextIDE.git
+- ## FFTextIDE.git
  
 - ##### Text.sh // IDE Main shell
 - ##### README.md
