@@ -17,7 +17,7 @@ my profile:
 file structure:
 - ## FFTextIDE.git
  
-- ##### Text.sh // IDE Main shell
-- ##### README.md
-- ##### id_ed25519.pub // public key
+- ### Text.sh // IDE Main shell
+- ### README.md
+- ### id_ed25519.pub // public key
 
