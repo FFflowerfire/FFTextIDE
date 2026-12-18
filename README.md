@@ -8,5 +8,3 @@ git clone https://github.com/FFflowerFire/FFTextIDE.git
 
 ```
 
-</p>
-
