@@ -1,4 +1,4 @@
-Hello Github firends
+Hello Github friends
 this a Text IDE for CLI
 Like Nano,Vim
 Git clone Command(for lazy people only):
