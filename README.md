@@ -12,7 +12,7 @@ usage permissions:
 
 my profile:
 
-[github profile](https://github.com/FFflowerFire)
+- [github profile](https://github.com/FFflowerFire)
 
 file structure:
 - ## FFTextIDE.git
